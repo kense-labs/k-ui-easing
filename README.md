@@ -1,6 +1,6 @@
 # k-ui-easing
 
-K1214 · 缓动曲线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1214 · 缓动曲线 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 定点数缓动曲线求值器（千分制进度 0..1000），支持线性、二次缓入、二次缓出与阶跃模式，保证单调性与端点守恒。
 
@@ -11,7 +11,7 @@ K1214 · 缓动曲线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ui_easing;`：
 
 ```sh
-k add kense-labs/k-ui-easing --version "^0.1.0"
+k add kense-labs/k-ui-easing --version "^0.1.1"
 k lock
 k audit
 ```
