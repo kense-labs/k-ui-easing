@@ -1,7 +1,7 @@
 namespace ui_easing;
 
 import std;
-import .internal.core;
+import .internal.ui_easing_core;
 
 struct EaseResult {
     ok:        bool = false,
@@ -28,10 +28,10 @@ fn ease_value(mode: i64, t_milli: i64) -> EaseResult {
         return EaseResult { ok: true, rc: 0, out_milli: t_milli };
     }
     if mode == 1 {
-        return EaseResult { ok: true, rc: 0, out_milli: core::quad_in(t_milli) };
+        return EaseResult { ok: true, rc: 0, out_milli: ui_easing_core::quad_in(t_milli) };
     }
     if mode == 2 {
-        return EaseResult { ok: true, rc: 0, out_milli: core::quad_out(t_milli) };
+        return EaseResult { ok: true, rc: 0, out_milli: ui_easing_core::quad_out(t_milli) };
     }
     let s = if t_milli >= 1000 { 1000 } else { 0 };
     return EaseResult { ok: true, rc: 0, out_milli: s };

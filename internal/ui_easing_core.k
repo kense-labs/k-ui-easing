@@ -1,4 +1,4 @@
-namespace core;
+namespace ui_easing_core;
 
 fn quad_in(t: i64) -> i64 {
     return (t * t) / 1000;
