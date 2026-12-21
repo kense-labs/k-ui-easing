@@ -9,7 +9,7 @@ struct EaseResult {
     out_milli: i64  = 0,
 }
 
-fn easing_diagnostic(rc: i64) -> const u8[:] {
+inline fn easing_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "progress_out_of_range"; }
     if rc == 2 { return "unknown_easing_mode"; }
@@ -17,7 +17,7 @@ fn easing_diagnostic(rc: i64) -> const u8[:] {
 }
 
 // mode: 0=linear, 1=quad_in, 2=quad_out, 3=step_end
-fn ease_value(mode: i64, t_milli: i64) -> EaseResult {
+inline fn ease_value(mode: i64, t_milli: i64) -> EaseResult {
     if t_milli < 0 || t_milli > 1000 {
         return EaseResult { ok: false, rc: 1, .. };
     }
